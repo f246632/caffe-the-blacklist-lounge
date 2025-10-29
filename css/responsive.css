@@ -1,0 +1,514 @@
+/* ===================================
+   RESPONSIVE STYLES
+   Mobile-First Design for All Devices
+   =================================== */
+
+/* ===================================
+   TABLET LANDSCAPE - 1024px
+   =================================== */
+@media (max-width: 1024px) {
+    :root {
+        --spacing-lg: 3rem;
+        --spacing-xl: 4rem;
+    }
+
+    .drinks-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+}
+
+/* ===================================
+   TABLET - 768px
+   =================================== */
+@media (max-width: 768px) {
+    :root {
+        --spacing-md: 1.5rem;
+        --spacing-lg: 2.5rem;
+        --spacing-xl: 3rem;
+    }
+
+    /* Navigation */
+    .navbar .container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        max-width: 300px;
+        height: 100vh;
+        background-color: rgba(10, 10, 10, 0.98);
+        flex-direction: column;
+        padding: var(--spacing-xl) var(--spacing-md);
+        gap: var(--spacing-sm);
+        transition: var(--transition-normal);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .nav-menu.active {
+        right: 0;
+    }
+
+    .nav-toggle {
+        display: flex;
+        z-index: 1001;
+    }
+
+    .nav-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(7px, 7px);
+    }
+
+    .nav-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .nav-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 500px;
+        background-attachment: scroll;
+    }
+
+    .hero-title {
+        letter-spacing: 4px;
+    }
+
+    .hero-subtitle {
+        letter-spacing: 2px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    /* About Section */
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-text {
+        padding-right: 0;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Location */
+    .location-content {
+        grid-template-columns: 1fr;
+    }
+
+    .location-info {
+        order: 2;
+    }
+
+    .location-map {
+        order: 1;
+        margin-bottom: var(--spacing-md);
+    }
+
+    /* Contact */
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    /* Lightbox */
+    .lightbox-prev,
+    .lightbox-next {
+        font-size: 2rem;
+    }
+
+    .lightbox-close {
+        top: var(--spacing-sm);
+        right: var(--spacing-sm);
+    }
+}
+
+/* ===================================
+   MOBILE - 480px
+   =================================== */
+@media (max-width: 480px) {
+    :root {
+        font-size: 14px;
+        --spacing-sm: 0.75rem;
+        --spacing-md: 1rem;
+        --spacing-lg: 2rem;
+        --spacing-xl: 2.5rem;
+    }
+
+    /* Container */
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    /* Typography */
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    h3 { font-size: 1.25rem; }
+    h4 { font-size: 1.125rem; }
+
+    .lead {
+        font-size: 1.125rem;
+    }
+
+    /* Navigation */
+    .nav-brand h1 {
+        font-size: 1.25rem;
+        letter-spacing: 2px;
+    }
+
+    .nav-tagline {
+        font-size: 0.625rem;
+    }
+
+    .nav-menu {
+        width: 80%;
+        max-width: none;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+        letter-spacing: 3px;
+    }
+
+    .hero-subtitle {
+        font-size: 0.875rem;
+        letter-spacing: 1px;
+    }
+
+    .hero-description {
+        font-size: 0.875rem;
+    }
+
+    .scroll-indicator {
+        bottom: var(--spacing-sm);
+    }
+
+    .scroll-arrow {
+        width: 25px;
+        height: 40px;
+    }
+
+    /* Section Headers */
+    .section-subtitle {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+    }
+
+    .title-underline {
+        width: 60px;
+        height: 2px;
+    }
+
+    /* Buttons */
+    .btn {
+        padding: 0.875rem 2rem;
+        font-size: 0.875rem;
+    }
+
+    /* About Section */
+    .about {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .features-grid {
+        gap: var(--spacing-sm);
+    }
+
+    .feature-item {
+        padding: var(--spacing-sm);
+    }
+
+    .feature-icon {
+        font-size: 2.5rem;
+    }
+
+    /* Drinks Section */
+    .drinks {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .drinks-grid {
+        gap: var(--spacing-sm);
+    }
+
+    .drink-category {
+        padding: var(--spacing-sm);
+    }
+
+    .category-title {
+        font-size: 1.25rem;
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .drink-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+
+    .drink-header h4 {
+        font-size: 1rem;
+    }
+
+    .drink-price {
+        font-size: 0.875rem;
+    }
+
+    .drink-description {
+        font-size: 0.8125rem;
+    }
+
+    /* Gallery */
+    .gallery {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xs);
+    }
+
+    .gallery-icon {
+        font-size: 2rem;
+    }
+
+    /* Location */
+    .location {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .info-card {
+        padding: var(--spacing-sm);
+    }
+
+    .info-card h3 {
+        font-size: 1.125rem;
+    }
+
+    .info-card p {
+        font-size: 0.875rem;
+    }
+
+    .hours-item {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    /* Contact */
+    .contact {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .contact-methods {
+        gap: var(--spacing-sm);
+    }
+
+    .contact-method {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-xs);
+    }
+
+    .method-icon {
+        font-size: 1.5rem;
+    }
+
+    /* Footer */
+    .footer {
+        padding: var(--spacing-lg) 0 var(--spacing-sm);
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    /* Lightbox */
+    #lightboxImage {
+        max-width: 95%;
+        max-height: 80vh;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+        font-size: 1.5rem;
+        padding: var(--spacing-xs);
+    }
+
+    .lightbox-prev {
+        left: var(--spacing-xs);
+    }
+
+    .lightbox-next {
+        right: var(--spacing-xs);
+    }
+
+    .lightbox-counter {
+        font-size: 0.875rem;
+        padding: 0.25rem 0.75rem;
+    }
+}
+
+/* ===================================
+   EXTRA SMALL MOBILE - 320px
+   =================================== */
+@media (max-width: 320px) {
+    :root {
+        font-size: 13px;
+        --spacing-xs: 0.375rem;
+        --spacing-sm: 0.625rem;
+        --spacing-md: 0.875rem;
+        --spacing-lg: 1.5rem;
+        --spacing-xl: 2rem;
+    }
+
+    .hero-title {
+        font-size: 1.75rem;
+    }
+
+    .nav-brand h1 {
+        font-size: 1.125rem;
+    }
+
+    .feature-icon {
+        font-size: 2rem;
+    }
+
+    .btn {
+        padding: 0.75rem 1.5rem;
+    }
+}
+
+/* ===================================
+   LARGE DESKTOP - 1440px+
+   =================================== */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .hero {
+        min-height: 800px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ===================================
+   ULTRA WIDE - 1920px+
+   =================================== */
+@media (min-width: 1920px) {
+    :root {
+        font-size: 18px;
+    }
+
+    .container {
+        max-width: 1600px;
+    }
+
+    .hero {
+        min-height: 900px;
+    }
+}
+
+/* ===================================
+   PRINT STYLES
+   =================================== */
+@media print {
+    * {
+        background: white !important;
+        color: black !important;
+        box-shadow: none !important;
+    }
+
+    nav, .hero-buttons, .scroll-indicator,
+    .gallery-overlay, .lightbox, footer {
+        display: none !important;
+    }
+
+    .hero {
+        background: none !important;
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    section {
+        page-break-inside: avoid;
+    }
+
+    a[href]:after {
+        content: " (" attr(href) ")";
+    }
+}
+
+/* ===================================
+   ACCESSIBILITY
+   =================================== */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --color-primary: #000000;
+        --color-secondary: #FFD700;
+        --color-white: #FFFFFF;
+    }
+
+    .btn {
+        border-width: 3px;
+    }
+}
+
+/* Dark Mode Support (System Preference) */
+@media (prefers-color-scheme: dark) {
+    /* The site is already dark-themed, but we can enhance it */
+    :root {
+        --color-light: #2a2a2a;
+        --color-gray-light: #cccccc;
+    }
+}
